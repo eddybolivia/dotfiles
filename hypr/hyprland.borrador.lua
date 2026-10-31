@@ -575,39 +575,39 @@ hl.bind(mainMod .. " + " .. "mouse:273", hl.dsp.window.resize(), { mouse = true 
 
 -- Mover la ventana enfocada al monitor de al lado (Izquierda o Derecha)
 
-hl.bind(mainMod .. " + " .. "ALT" .. " + " .. "h", hl.dsp.window.move({ direction = "mon:HDMI-A-1" }))
+hl.bind(mainMod .. " + " .. "ALT" .. " + " .. "h", hl.dsp.window.move({ monitor = "HDMI-A-1" }))
 
-hl.bind(mainMod .. " + " .. "ALT" .. " + " .. "l", hl.dsp.window.move({ direction = "mon:eDP-1" }))
+hl.bind(mainMod .. " + " .. "ALT" .. " + " .. "l", hl.dsp.window.move({ monitor = "eDP-1" }))
 
 -- Workspaces para la Samsung (HDMI-A-1)
 
 hl.workspace_rule({
-	workspace = 1,
+	workspace = "1",
 	monitor = "HDMI-A-1",
 	default = true,
 	gaps_out = "12 25 10 10",
 })
 
 hl.workspace_rule({
-	workspace = 2,
+	workspace = "2",
 	monitor = "HDMI-A-1",
 	gaps_out = "12 25 10 10",
 })
 
 hl.workspace_rule({
-	workspace = 3,
+	workspace = "3",
 	monitor = "HDMI-A-1",
 	gaps_out = "12 25 10 10",
 })
 
 hl.workspace_rule({
-	workspace = 4,
+	workspace = "4",
 	monitor = "HDMI-A-1",
 	gaps_out = "12 25 10 10",
 })
 
 hl.workspace_rule({
-	workspace = 5,
+	workspace = "5",
 	monitor = "HDMI-A-1",
 	gaps_out = "12 25 10 10",
 })
@@ -615,28 +615,28 @@ hl.workspace_rule({
 -- Workspaces para la Laptop (eDP-1)
 
 hl.workspace_rule({
-	workspace = 6,
+	workspace = "6",
 	monitor = "eDP-1",
 	default = true,
 })
 
 hl.workspace_rule({
-	workspace = 7,
+	workspace = "7",
 	monitor = "eDP-1",
 })
 
 hl.workspace_rule({
-	workspace = 8,
+	workspace = "8",
 	monitor = "eDP-1",
 })
 
 hl.workspace_rule({
-	workspace = 9,
+	workspace = "9",
 	monitor = "eDP-1",
 })
 
 hl.workspace_rule({
-	workspace = 10,
+	workspace = "10",
 	monitor = "eDP-1",
 })
 
