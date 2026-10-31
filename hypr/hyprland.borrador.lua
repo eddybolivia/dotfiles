@@ -585,31 +585,31 @@ hl.workspace_rule({
 	workspace = "1",
 	monitor = "HDMI-A-1",
 	default = true,
-	gaps_out = "12 25 10 10",
+	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "2",
 	monitor = "HDMI-A-1",
-	gaps_out = "12 25 10 10",
+	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "3",
 	monitor = "HDMI-A-1",
-	gaps_out = "12 25 10 10",
+	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "4",
 	monitor = "HDMI-A-1",
-	gaps_out = "12 25 10 10",
+	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "5",
 	monitor = "HDMI-A-1",
-	gaps_out = "12 25 10 10",
+	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
 })
 
 -- Workspaces para la Laptop (eDP-1)
