@@ -413,6 +413,9 @@ hl.bind(mainMod .. " + " .. "return", hl.dsp.exec_cmd("kitty"))
 
 hl.bind(mainMod .. " + " .. "F", hl.dsp.exec_cmd("firefox"))
 
+-- Pantalla completa: activar y desactivar
+hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
+
 hl.bind(mainMod .. " + " .. "C", hl.dsp.exec_cmd("chromium"))
 
 hl.bind(mainMod .. " + " .. "Q", hl.dsp.window.close())
@@ -585,31 +588,31 @@ hl.workspace_rule({
 	workspace = "1",
 	monitor = "HDMI-A-1",
 	default = true,
-	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
+	gaps_out = { top = 12, right = 35, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "2",
 	monitor = "HDMI-A-1",
-	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
+	gaps_out = { top = 12, right = 35, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "3",
 	monitor = "HDMI-A-1",
-	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
+	gaps_out = { top = 12, right = 35, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "4",
 	monitor = "HDMI-A-1",
-	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
+	gaps_out = { top = 12, right = 35, bottom = 10, left = 10 },
 })
 
 hl.workspace_rule({
 	workspace = "5",
 	monitor = "HDMI-A-1",
-	gaps_out = { top = 12, right = 25, bottom = 10, left = 10 },
+	gaps_out = { top = 12, right = 35, bottom = 10, left = 10 },
 })
 
 -- Workspaces para la Laptop (eDP-1)
