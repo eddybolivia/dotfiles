@@ -23,12 +23,20 @@ hl.monitor({
 	scale = 1,
 })
 
+-- 1b. Monitor de Carlitos (Samsung S19D300, nativo 1366x768)
+hl.monitor({
+	output = "desc:Samsung Electric Company S19D300 H4LH301119",
+	mode = "1366x768@60",
+	position = "0x0",
+	scale = 1,
+})
+
 -- 2. Monitor Laptop (Secundario - Derecha)
 
 hl.monitor({
 	output = "eDP-1",
 	mode = "1366x768@60",
-	position = "1920x0",
+	position = "auto-right",
 	scale = 1,
 })
 
